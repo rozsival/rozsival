@@ -46,7 +46,7 @@ with one eye on the economics and the other on long-term sustainability. Still a
 - ♥️
   &nbsp;[TypeScript](https://github.com/microsoft/TypeScript), [React](https://github.com/facebook/react) & [Node.js](https://github.com/nodejs/node) –
   still and forever
-- 🧩 &nbsp;My harness: [**OMP**](https://omp.sh), [**Herdr**](https://herdr.dev) & [**Moshi**](https://getmoshi.app)
+- 🧩 &nbsp;My harness: [Claude Code](https://claude.com/product/claude-code), [**OMP**](https://omp.sh), [**Herdr**](https://herdr.dev) & [**Moshi**](https://getmoshi.app)
 - 🧠 &nbsp;[Claude](https://claude.ai) in the cloud, [llama.cpp](https://github.com/ggml-org/llama.cpp) at home
 - ⚙️ &nbsp;DevOps & cloud architecture, Docker, GitHub Actions
 
